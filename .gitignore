@@ -1,0 +1,32 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+backups/
+sauvegardes/
+*.rar
+*.zip
+build/
+dist/
+*.spec
+.idea/
+.vscode/
+*.log
+
+# Exécutables d'installation
+*.exe
+
+# Données et archives serveur
+server/uploads/
+server/_archives/
+*.db
+*.db.*
+*.bak
+*.bak_*
